@@ -121,3 +121,16 @@ h1 {
     transform: translateY(-10px);
 }
 
+@media (max-width:600px) {
+    .bar-nav {
+        flex-direction: column;
+    }
+
+    .bar-nav ul {
+        flex-wrap: wrap;
+    }
+
+    .contenu {
+        flex-direction: column;
+    }
+}
